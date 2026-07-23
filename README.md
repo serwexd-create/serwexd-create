@@ -15,7 +15,6 @@ I'm an Electrical Engineering and Automation student and a Hardware Engineer (El
 <p>
   <img src="https://img.shields.io/badge/TIA_Portal-005F9E?style=for-the-badge&logo=siemens&logoColor=white" />
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 </p>
 
 **Cloud, Servers & DevOps**
