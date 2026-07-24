@@ -1,7 +1,6 @@
-
 # Michał Soszka
 
-I'm an Electrical Engineering and Automation student and a Hardware Engineer (Electronics Section) at PK MECH Formula Student Racing Team.
+Electrical Engineering student & Hardware Developer. Focused on PCB design, control systems, and cloud infrastructure.
 
 ## 🛠️ Skillset
 
@@ -34,16 +33,14 @@ I'm an Electrical Engineering and Automation student and a Hardware Engineer (El
 
 ## 💼 Experience
 
-**PK MECH Formula Student Racing Team**
-*Hardware Engineer (Electronics Section)*
-
-Since November 2025, I am an active member of the Electronics Section. I am primarily responsible for designing and simulating the Tractive System Active Light (TSAL) circuitry for our Formula Student vehicle.
-
-My work covers custom multi-board circuit layouts, macro-model netlist simulations, and advanced component selection (e.g., substituting standard MLCCs with automotive-grade polymer and tantalum capacitors to ensure strict frequency stability). I utilize Altium Designer and LTspice to bring these systems from concept to production-ready boards.
+**Hardware Engineer (Electronics Section) @ PK MECH Formula Student Racing Team**
+* Driving the development and simulation of the Tractive System Active Light (TSAL) circuitry for an electric race car.
+* Executing custom multi-board circuit layouts and macro-model netlist simulations from concept to production-ready boards.
+* Specialized in hardware optimization: engineering solutions to eliminate DC bias drops by substituting standard MLCCs with automotive-grade polymer and tantalum capacitors to ensure high-frequency stability.
 
 ---
 
 ## 🚀 Featured Projects
 
-* **Asymmetric Y4copter Flight Controller:** Designing and building a custom flight controller board featuring an ESP32 module, voltage regulators, and a BMI270 gyroscope, mounted on a custom 3D-printed PETG frame.
-* **Game Server Cloud Infrastructure:** Deploying and maintaining self-hosted multiplayer servers utilizing Docker containers, automated backup sequences, SSH/SFTP management, and Oracle Cloud architecture.
+* **Custom Asymmetric Y4copter:** Engineered a drone from the ground up. Designed and assembled a proprietary flight controller board (integrating an ESP32 module, voltage regulators, and a BMI270 gyroscope) mounted on a custom 3D-printed PETG frame.
+* **Cloud Infrastructure & Server Administration:** Architected and successfully migrated self-hosted game server environments to Intel-based hardware. Managing Docker container deployments, automated backup routines, and secure SSH/SFTP access across Oracle Cloud and Linux environments.
