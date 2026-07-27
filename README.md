@@ -2,7 +2,7 @@
 
 Electrical Engineering student & Hardware Developer. Focused on PCB design, control systems, and cloud infrastructure.
 
-## 🛠️ Skillset
+## Skillset
 
 **Hardware & PCB Design**
 <p>
@@ -31,16 +31,18 @@ Electrical Engineering student & Hardware Developer. Focused on PCB design, cont
 
 ---
 
-## 💼 Experience
+## Experience
 
 **Hardware Engineer (Electronics Section) @ PK MECH Formula Student Racing Team**
-* Driving the development and simulation of the Tractive System Active Light (TSAL) circuitry for an electric race car.
+* Driving the development and simulation of low-voltage electronic systems for an electric race car.
 * Executing custom multi-board circuit layouts and macro-model netlist simulations from concept to production-ready boards.
-* Specialized in hardware optimization: engineering solutions to eliminate DC bias drops by substituting standard MLCCs with automotive-grade polymer and tantalum capacitors to ensure high-frequency stability.
+* Specialized in hardware optimization: strategic component selection to eliminate voltage drops, ensure high-frequency stability, and optimize overall circuit performance.
+* Supporting hardware development with 3D modeling and rapid prototyping for custom electronic mounting solutions and enclosures.
+
+<p align="center">
+  
+  <img src="tsal1.1.png" width="700" alt="PCB Design Preview">
+</p>
 
 ---
 
-## 🚀 Featured Projects
-
-* **Custom Asymmetric Y4copter:** Engineered a drone from the ground up. Designed and assembled a proprietary flight controller board (integrating an ESP32 module, voltage regulators, and a BMI270 gyroscope) mounted on a custom 3D-printed PETG frame.
-* **Cloud Infrastructure & Server Administration:** Architected and successfully migrated self-hosted game server environments to Intel-based hardware. Managing Docker container deployments, automated backup routines, and secure SSH/SFTP access across Oracle Cloud and Linux environments.
